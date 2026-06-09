@@ -1,0 +1,34 @@
+@charset "UTF-8";
+
+body {
+    background-color: rgb(252, 210, 236);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+    color: rgb(235, 34, 141);
+}
+
+h1#principal{
+    text-align: center;
+    color: brown;
+    
+}
+
+h2{
+    color: rgb(105, 7, 55);
+}
+
+.básico{
+    color: rgb(161, 94, 224);
+}
+
+.destaque{
+    color: darkblue;
+}
+
+
+/*
+em HTML é id = em CSS é # (só um elemento por doc
+em HTML é class = em CSS é . (vários class
+*/
